@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+wallet.json
+*-wallet.json
+key.json
+*.key
+ve-vote-claim-log.jsonl
